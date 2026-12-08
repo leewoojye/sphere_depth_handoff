@@ -1,0 +1,294 @@
+{
+  "K1": [
+    [
+      1622.7904629469097,
+      0.0,
+      862.1816837849993
+    ],
+    [
+      0.0,
+      1612.1652177686224,
+      598.6611998588804
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "D1": [
+    [
+      -0.3565186657048573,
+      0.29105261390320075,
+      -0.0072006368120109505,
+      -5.779560258696149e-05,
+      0.5641484556508876
+    ]
+  ],
+  "K2": [
+    [
+      1621.572854229602,
+      0.0,
+      1052.519483449163
+    ],
+    [
+      0.0,
+      1612.5908822907602,
+      621.5793127702991
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "D2": [
+    [
+      -0.3142842713786573,
+      0.12038841436571615,
+      -3.06166299988339e-05,
+      0.0011997722976238776,
+      0.8871561253041614
+    ]
+  ],
+  "R": [
+    [
+      0.9999348065695262,
+      0.004504045012105079,
+      -0.010492673124288629
+    ],
+    [
+      -0.00451143525321966,
+      0.999989591703915,
+      -0.0006807611867364196
+    ],
+    [
+      0.010489497734412472,
+      0.0007280538210127559,
+      0.9999447186594435
+    ]
+  ],
+  "T": [
+    [
+      -5.802371415187499
+    ],
+    [
+      0.102096281314096
+    ],
+    [
+      -0.0920777364885893
+    ]
+  ],
+  "R1": [
+    [
+      0.9998999980463626,
+      -0.013076161110773475,
+      0.0053858998773647195
+    ],
+    [
+      0.013078209209587495,
+      0.9999144169693936,
+      -0.00034522547427090256
+    ],
+    [
+      -0.005380924711809559,
+      0.0004156288764270688,
+      0.9999854363448913
+    ]
+  ],
+  "R2": [
+    [
+      0.9997194030302375,
+      -0.017590675622690097,
+      0.01586453075268564
+    ],
+    [
+      0.017584638476603656,
+      0.9998452430861086,
+      0.0005199689680906206
+    ],
+    [
+      -0.015871222212317564,
+      -0.00024085102848689455,
+      0.9998740152120512
+    ]
+  ],
+  "P1": [
+    [
+      1742.9314066544712,
+      0.0,
+      932.2318725585938,
+      0.0
+    ],
+    [
+      0.0,
+      1742.9314066544712,
+      603.0486450195312,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ]
+  ],
+  "P2": [
+    [
+      1742.9314066544712,
+      0.0,
+      932.2318725585938,
+      -10115.973884222554
+    ],
+    [
+      0.0,
+      1742.9314066544712,
+      603.0486450195312,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ]
+  ],
+  "Q": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      -932.2318725585938
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      -603.0486450195312
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1742.9314066544712
+    ],
+    [
+      0.0,
+      0.0,
+      0.17229496898690555,
+      -0.0
+    ]
+  ],
+  "baseline_mm": 5.804,
+  "image_size": [
+    1920,
+    1080
+  ],
+  "intrinsic_sources": [
+    "data/5mm 2/115_6/left_0039_mm.png",
+    "data/5mm 2/115_6/left_0228_mm.png",
+    "data/5mm 2/115_6/left_0176_mm.png",
+    "data/5mm 2/115_6/left_0212_mm.png",
+    "data/5mm 2/115_6/left_0233_mm.png",
+    "data/5mm 2/115_6/left_0135_mm.png",
+    "data/5mm 2/115_6/left_0133_mm.png",
+    "data/5mm 2/115_6/left_0011_mm.png",
+    "data/5mm 2/115_6/left_0226_mm.png",
+    "data/5mm 2/115_6/left_0117_mm.png",
+    "data/5mm 2/115_6/left_0165_mm.png",
+    "data/5mm 2/115_6/left_0185_mm.png",
+    "data/5mm 2/115_6/left_0219_mm.png",
+    "data/5mm 2/115_6/left_0145_mm.png",
+    "data/5mm 2/115_6/left_0192_mm.png",
+    "data/5mm 2/115_6/left_0084_mm.png",
+    "data/5mm 2/115_6/left_0028_mm.png",
+    "data/5mm 2/115_6/left_0235_mm.png",
+    "data/5mm 2/115_6/left_0110_mm.png",
+    "data/5mm 2/115_6/left_0007_mm.png",
+    "data/5mm 2/115_6/left_0210_mm.png",
+    "data/5mm 2/115_6/left_0224_mm.png",
+    "data/5mm 2/115_6/left_0160_mm.png",
+    "data/5mm 2/115_6/left_0123_mm.png",
+    "data/5mm 2/115_6/left_0173_mm.png",
+    "data/5mm 2/115_6/left_0168_mm.png",
+    "data/5mm 2/115_6/left_0057_mm.png",
+    "data/5mm 2/115_6/left_0216_mm.png",
+    "data/5mm 2/115_6/left_0197_mm.png",
+    "data/5mm 2/115_6/left_0213_mm.png",
+    "data/5mm 2/115_6/left_0183_mm.png",
+    "data/5mm 2/115_6/left_0120_mm.png",
+    "data/5mm 2/115_6/left_0180_mm.png",
+    "data/5mm 2/115_6/left_0095_mm.png",
+    "data/5mm 2/115_6/left_0200_mm.png",
+    "data/5mm 2/115_6/left_0119_mm.png",
+    "data/5mm 2/115_6/left_0112_mm.png",
+    "data/5mm 2/115_6/left_0223_mm.png",
+    "data/5mm 2/115_6/left_0190_mm.png",
+    "data/5mm 2/115_6/left_0080_mm.png",
+    "data/5mm 2/115_6/left_0175_mm.png",
+    "data/5mm 2/115_6/left_0232_mm.png",
+    "data/5mm 2/115_6/left_0140_mm.png",
+    "data/5mm 2/115_6/left_0138_mm.png",
+    "data/5mm 2/115_6/left_0104_mm.png",
+    "data/5mm 2/115_6/left_0170_mm.png",
+    "data/5mm 2/115_6/left_0033_mm.png",
+    "data/5mm 2/115_6/left_0182_mm.png",
+    "data/5mm 2/115_6/left_0067_mm.png",
+    "data/5mm 2/115_6/left_0205_mm.png",
+    "data/5mm 2/115_6/left_0177_mm.png",
+    "data/5mm 2/115_6/left_0129_mm.png",
+    "data/5mm 2/115_6/left_0196_mm.png",
+    "data/5mm 2/115_6/left_0202_mm.png",
+    "data/5mm 2/115_6/left_0001_mm.png"
+  ],
+  "grid_pose_sources": [
+    "data/5mm 2/99_85/left_0002_mm.png",
+    "data/5mm 2/99_85/left_0005_mm.png",
+    "data/5mm 2/99_85/left_0008_mm.png",
+    "data/5mm 2/99_85/left_0011_mm.png",
+    "data/5mm 2/99_85/left_0059_mm.png",
+    "data/5mm 2/99_85/left_0062_mm.png"
+  ],
+  "grid_holdout_sources": [
+    "data/5mm 2/99_85/left_0001_mm.png",
+    "data/5mm 2/99_85/left_0003_mm.png",
+    "data/5mm 2/99_85/left_0006_mm.png",
+    "data/5mm 2/99_85/left_0009_mm.png",
+    "data/5mm 2/99_85/left_0012_mm.png",
+    "data/5mm 2/99_85/left_0060_mm.png",
+    "data/5mm 2/99_85/left_0063_mm.png"
+  ],
+  "instrument_pose_sources": [
+    "data/instrument00/left-go-right-stop/left-go-left/left_0000_mm.png",
+    "data/instrument00/left-go-right-stop/left-go-left/left_0001_mm.png",
+    "data/instrument00/left-go-right-stop/left-go-left/left_0002_mm.png",
+    "data/instrument00/left-go-right-stop/left-go-right/left_0000_mm.png",
+    "data/instrument00/left-go-right-stop/left-go-right/left_0001_mm.png",
+    "data/instrument00/left-go-right-stop/left-go-right/left_0002_mm.png",
+    "data/instrument00/left-stop-right-go/right-go-left/left_0000_mm.png",
+    "data/instrument00/left-stop-right-go/right-go-left/left_0001_mm.png",
+    "data/instrument00/left-stop-right-go/right-go-right/left_0000_mm.png",
+    "data/instrument00/left-stop-right-go/right-go-right/left_0001_mm.png"
+  ],
+  "instrument_holdout_sources": [
+    "data/instrument00/left-go-right-stop/left-go-left/left_0003_mm.png",
+    "data/instrument00/left-go-right-stop/left-go-right/left_0003_mm.png",
+    "data/instrument00/left-stop-right-go/right-go-left/left_0002_mm.png",
+    "data/instrument00/left-stop-right-go/right-go-right/left_0002_mm.png"
+  ],
+  "board_holdout_vertical_px": [
+    0.379,
+    0.794
+  ],
+  "board_holdout_z_mm": [
+    112.036,
+    117.54
+  ],
+  "instrument_holdout_vertical_px": [
+    1.118,
+    6.014
+  ],
+  "instrument_holdout_matches": 436,
+  "instrument_holdout_matches_below_2px": 355,
+  "rectified_focal_length_px": 1742.9314066544712
+}

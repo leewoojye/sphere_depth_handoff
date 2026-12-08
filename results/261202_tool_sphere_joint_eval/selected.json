@@ -1,0 +1,5 @@
+{
+  "quadrant": "LL",
+  "offset": "rim10",
+  "rule": "equal-rank dynamic; static error tie-break"
+}
